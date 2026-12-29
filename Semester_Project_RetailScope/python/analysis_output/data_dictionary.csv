@@ -1,0 +1,22 @@
+source_field,meaning,dtype,distinct_values,missing,missing_pct
+Row ID,Unique order-line key,int64,9994,0,0.0
+Order ID,Order identifier,object,5009,0,0.0
+Order Date,Date the order was placed,datetime64[ns],1236,0,0.0
+Ship Date,Date the line shipped,datetime64[ns],1334,0,0.0
+Ship Mode,Shipping service class,object,4,0,0.0
+Customer ID,Pseudonymous customer key,object,793,0,0.0
+Customer Name,Customer label excluded from analysis,object,793,0,0.0
+Segment,Customer segment,object,3,0,0.0
+Country/Region,Country or market,object,1,0,0.0
+City,City in the order record,object,531,0,0.0
+State,State in the order record,object,49,0,0.0
+Postal Code,"Postal code, excluded from analysis",float64,630,11,0.11006603962377427
+Region,Sales region,object,4,0,0.0
+Product ID,Product identifier,object,1862,0,0.0
+Category,Product category,object,3,0,0.0
+Sub-Category,Product subcategory,object,17,0,0.0
+Product Name,Product label,object,1850,0,0.0
+Sales,Line sales in USD,float64,6144,0,0.0
+Quantity,Units on the line,int64,14,0,0.0
+Discount,Discount fraction from 0 to 1,float64,12,0,0.0
+Profit,Publisher-reported line profit in USD,float64,7545,0,0.0

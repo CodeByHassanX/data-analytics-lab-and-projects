@@ -1,0 +1,3 @@
+model,test_accuracy
+Original 13 features,1.0
+PCA 95% variance,0.9777777777777777

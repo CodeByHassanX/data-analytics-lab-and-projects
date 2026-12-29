@@ -1,0 +1,8 @@
+group,n,area_pct_raw,shapiro_p_raw,skew_raw,area_pct_log,shapiro_p_log,skew_log
+Transportation,1128,80.6448,0.0,2.8385,98.485,0.0,1.9013
+Academic Supplies,80,63.2523,0.0,3.3825,85.2124,0.0,1.7307
+Refreshments,701,98.4777,0.0,2.8596,99.9976,0.0,0.1051
+Social & Extracurricular,40,77.526,0.0,2.3326,92.7913,0.2072,0.4996
+Miscellaneous,126,73.9339,0.0,3.2404,89.86,0.0,0.1689
+Transportation (motorcycle only),1018,99.7745,0.0,-0.0272,99.1917,0.0,-0.5969
+Academic (excl. one-offs),72,75.0239,0.0,2.0205,92.6735,0.0,1.0928

@@ -1,0 +1,9 @@
+check,count
+Rows,9994
+Exact duplicate rows,0
+Duplicate Row IDs,0
+Ship before order,0
+Sales <= 0,0
+Invalid quantities,0
+Discount outside 0–100%,0
+Missing postal codes,11

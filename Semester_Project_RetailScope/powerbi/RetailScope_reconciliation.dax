@@ -1,0 +1,19 @@
+-- Portfolio measures for the supplied PBIX snapshot.
+EVALUATE
+ROW (
+    "Sales", [Total Sales],
+    "Profit", [Total Profit],
+    "Margin", [Profit Margin],
+    "Orders", [Order Volume],
+    "Lines", COUNTROWS ( Orders )
+)
+
+-- Populated discount bands for comparison with the corrected notebook output.
+EVALUATE
+SUMMARIZECOLUMNS (
+    Orders[Discount Band],
+    "Sales", [Total Sales],
+    "Profit", [Total Profit],
+    "Lines", COUNTROWS ( Orders )
+)
+ORDER BY Orders[Discount Band]

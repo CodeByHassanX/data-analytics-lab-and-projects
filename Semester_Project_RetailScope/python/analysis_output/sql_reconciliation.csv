@@ -1,0 +1,10 @@
+Python vs SQL check,Values or groups matched,status
+"Portfolio counts, totals and margins",11,Pass
+Category rows matched,3,Pass
+Regions matched after state lookup join,4,Pass
+Discount threshold groups matched,2,Pass
+Shipping-mode groups matched,4,Pass
+Monthly totals and growth matched,48,Pass
+Yearly totals and growth matched,4,Pass
+Return join counts and totals matched,5,Pass
+Customer tiers matched,5,Pass

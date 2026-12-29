@@ -1,0 +1,5 @@
+dataset,model,test_accuracy
+Circles,Linear PCA (2 PCs),0.4777777777777778
+Circles,RBF Kernel PCA (8 PCs),1.0
+Moons,Linear PCA (2 PCs),0.8888888888888888
+Moons,RBF Kernel PCA (8 PCs),0.9944444444444445

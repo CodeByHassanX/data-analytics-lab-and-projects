@@ -1,0 +1,23 @@
+# Local environments and generated scratch files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+~$*
+Thumbs.db
+.DS_Store
+.env
+.env.*
+tmp/
+*.inspect.ndjson
+
+# Personal university submissions (contain name, registration number, group info)
+*.docx
+*.pptx
+**/report/*.docx
+**/report/*.pdf
+CEP_Expense_Analysis/code/build_report.py
+CEP_Expense_Analysis/code/make_code_images.py
+CEP_Expense_Analysis/notebook/CEA_report_cells.ipynb
+Semester_Project_RetailScope/presentation/

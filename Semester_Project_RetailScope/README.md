@@ -15,8 +15,8 @@ RetailScope uses the Orders sheet of Tableau Public Superstore, checks People as
 | `python/analysis_output/` | Regenerated CSVs, reconciliation results and high-resolution charts. |
 | `powerbi/RetailScope.pbix` | Three-page report using the validated embedded snapshot. |
 | `powerbi/RetailScope_reconciliation.dax` | Read-only KPI and discount band checks for the Power BI model. |
-| [Final report](RetailScope_Project_Submission_Final.docx) | Project findings, Python walkthrough and Power BI dashboard screenshots. |
-| `presentation/RetailScope_Final_Professional.pptx` | Evaluation deck with 11 main slides and 2 appendix slides. |
+| Local final report (excluded from Git) | University submission with findings and dashboard screenshots. |
+| Local presentation (excluded from Git) | Evaluation deck with 11 main slides and 2 appendix slides. |
 | `python/analysis_output/charts/` | Regenerated analysis figures; dashboard captures are embedded in the report and presentation. |
 | `PROJECT_REVIEW.md` | Verification evidence and remaining interaction limits. |
 
@@ -44,3 +44,7 @@ The runner executes notebooks 01 through 05 in sequence from the workbook and sa
 ## Power BI demonstration
 
 Open `powerbi/RetailScope.pbix` in Power BI Desktop. It contains **Executive overview**, **Pricing and products**, and **Markets and fulfillment**. The four slicers shown on the overview are year, customer segment, ship mode and region. Run the supplied DAX in DAX Query View for the stored model. Customer tiers and RFM are in notebook 04. Return analysis is in notebook 03. Full filter interactions, drill-through and refresh against a changed workbook remain outside the verified scope.
+
+## Repository availability
+
+The data, analysis code, saved numerical outputs, charts and Power BI snapshot are included in Git. The university report and presentation remain local under the existing ignore rules. They are optional supporting submissions, not prerequisites for reproducing the public analysis.
